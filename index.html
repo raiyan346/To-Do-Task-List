@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="row">
+            <div class="col-12">
+                <div class="card">
+                    <div class="card-content">
+                        <span class="card-title">Task List</span>
+                        <div class="row">
+                            <form id="task-form">
+                                <div class="input-field col s12">
+                                    <input type="text" name="task" id="task" value="test">
+                                    <label for="task">New Task</label>
+                                </div>
+                                <input type="submit" value="Add Task" class="btn purple">
+                            </form>
+                        </div>
+
+                        <div class="class-action">
+                        <h5 class="test" id="task-title">
+                            Tasks
+                        </h5>
+
+                        <div class="search-field col s12">
+                            <input type="text" name="task" id="search" placeholder="Search a list">
+                        </div>
+
+                        <ul class="collection" id="taskList">
+                            <!-- <li class="collection-item">
+                                List Item 1
+                                <a href="#" class="delete-item secondary-content" id="test" title="im Link">
+                                <i class="fa-remove">X</i>
+                                </a>
+                            </li>
+                            <li class="collection-item">
+                                List Item 2
+                                <a href="#" class="delete-item secondary-content" id="test" title="im Link">
+                                <i class="fa-remove">X</i>
+                                </a>
+                            </li>
+                            <li class="collection-item">
+                                List Item 3
+                                <a href="#" class="delete-item secondary-content" id="test" title="im Link">
+                                <i class="fa-remove">X</i>
+                                </a>
+                            </li> -->
+                        </ul>
+                        <a href="#" class="clear-task btn black" id="btn-task">Clear Task</a>
+
+                    </div>
+
+
+                    </div>
+
+                    
+
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+    <script src="./app.js"></script>
+</body>
+</html>

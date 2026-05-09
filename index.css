@@ -1,0 +1,9 @@
+@media (max-width: 768px){
+    .container{
+        width: 50%;
+        text-align: center;
+    }
+    .collection-item{
+        flex-direction: column;
+    }
+}
